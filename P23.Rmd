@@ -1,0 +1,20 @@
+---
+title: "EMELY VALERIA MONSE"
+author: "EVM"
+date: "2026-12-04"
+output:
+  pdf_document: default
+  html_document: default
+---
+
+```{r}
+# Folios que revisó cada persona
+revisados <- c(Ana = 28, Luis = 19, Rosa = 25, Diego = 22, Elena = 31)
+
+# ¿Quiénes cumplieron la meta?
+revisados[revisados >= 25]
+
+# ¿Cuántas personas cumplieron?
+sum(revisados >= 25)
+```
+
